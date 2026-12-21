@@ -690,3 +690,35 @@ a.read-more:hover { opacity: 0.7; }
 .btn.btn-outline-light { background: transparent; color: #fff; border-color: rgba(255,255,255,.85); }
 .btn.btn-outline-light:hover { background: rgba(255,255,255,.12); }
 .bg-dark .field-tag { color: #e9c9a8; }
+
+/* ── Contrast pass + places strip ── */
+:root {
+  --dark: #475040;          /* deeper olive: white text now passes WCAG AA */
+  --dark-deep: #343b2e;
+  --dark-grove: #3e4636;
+  --accent: #9a4f2a;
+  --accent-deep: #7d3f20;
+  --text-mid: #3a3a3a;
+  --text-light: #5c5c5c;
+}
+.eyebrow { color: var(--accent-deep); }
+.eyebrow.light, .bg-dark .field-tag, .proj-content.light .field-tag { color: #f2d3b3; }
+.field-tag { color: var(--accent-deep); }
+.sec-head.light p, .bg-dark .field-place, .proj-content.light .field-place { color: rgba(255,255,255,.85); }
+.hero-v2 .hero-lead { color: #fff; }
+.theme p, .note-feature p { color: rgba(255,255,255,.92); }
+.values-row span { border-color: rgba(71,80,64,.5); color: var(--ink); }
+.cta-inner p, .cta-way small { color: rgba(255,255,255,.88); }
+.footer { color: rgba(255,255,255,.8); }
+.footer-col ul a, .footer-col address, .footer-col address a { color: rgba(255,255,255,.78); }
+.footer-col ul a:hover, .footer-col address a:hover { color: #fff; }
+.footer-brand .copy { color: rgba(255,255,255,.65); }
+.btn.btn-outline-dark { color: var(--ink); border-color: var(--ink); }
+
+.places-strip { background: var(--dark-deep); color: #fff; }
+.places-inner { display: flex; align-items: center; gap: 2rem; padding-top: 1.4rem; padding-bottom: 1.4rem; flex-wrap: wrap; }
+.places-label { font-size: .7rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: #f2d3b3; white-space: nowrap; }
+.places { display: flex; flex-wrap: wrap; gap: .4rem 0; }
+.places li { font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: #fff; }
+.places li + li::before { content: '·'; font-style: normal; margin: 0 .9rem; color: rgba(255,255,255,.45); }
+@media (max-width: 600px) { .places-inner { gap: .6rem; } .places li { font-size: .95rem; } .places li + li::before { margin: 0 .55rem; } }
