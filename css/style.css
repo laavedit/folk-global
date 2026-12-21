@@ -722,3 +722,35 @@ a.read-more:hover { opacity: 0.7; }
 .places li { font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: #fff; }
 .places li + li::before { content: '·'; font-style: normal; margin: 0 .9rem; color: rgba(255,255,255,.45); }
 @media (max-width: 600px) { .places-inner { gap: .6rem; } .places li { font-size: .95rem; } .places li + li::before { margin: 0 .55rem; } }
+
+/* ── Brand palette from the FOLK logo (olive trunk + leaf green) ── */
+:root {
+  --dark: #5a6350;          /* logo olive */
+  --dark-deep: #454c3c;
+  --dark-grove: #505846;
+  --dark-mid: #6b7460;
+  --cream: #ebeadf;
+  --cream-light: #f5f4ec;
+  --accent: #4d7238;        /* logo leaf, deepened for white text */
+  --accent-deep: #466a33;
+  --leaf-light: #d2e8bc;
+  --nav-h: 82px;
+}
+.eyebrow.light, .bg-dark .field-tag, .proj-content.light .field-tag, .places-label { color: var(--leaf-light); }
+.hero-v2 h1 em, .fact strong, .theme-num, .cta-way .arr { color: var(--leaf-light); }
+.mission-quote em { color: var(--accent); }
+.values-row span { border-color: rgba(77,114,56,.45); }
+.facts, .places-strip { background: var(--dark); border-top: 1px solid rgba(255,255,255,.12); }
+.bg-dark, .cta-band, .navbar { background: var(--dark); }
+.footer { background: var(--dark-deep); }
+
+/* Bigger logo */
+.logo-img { height: 62px; }
+.logo-img-sm { height: 72px; }
+.footer-brand .logo-sm { margin-bottom: 1.2rem; }
+@media (max-width: 600px) { :root { --nav-h: 70px; } .logo-img { height: 50px; } }
+.blog-page .sec-head h1 { color: #fff !important; line-height: 1.2; }
+.blog-page .sec-head .lead { color: rgba(255,255,255,.88); }
+.blog-page .sec-head .eyebrow { color: var(--leaf-light); }
+.blog-card .meta-text, .blog-post-page .meta-info, .recent-post-item .meta-text { color: rgba(255,255,255,.8); }
+.blog-card-body p { color: rgba(255,255,255,.82) !important; }

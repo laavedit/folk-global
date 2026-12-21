@@ -63,9 +63,6 @@ document.querySelectorAll('form.form-minimal').forEach(form => {
   });
 });
 
-// Current year in footer
-document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
-
 // Accordion (Read More / Read Less)
 document.querySelectorAll('.accordion-toggle').forEach(btn => {
   btn.addEventListener('click', () => {
