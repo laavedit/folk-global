@@ -867,3 +867,8 @@ a.read-more:hover { opacity: 0.7; }
   .page-hero { min-height: 70vh; }
   .leader-photo { width: 120px; height: 120px; }
 }
+/* Larger logo */
+:root { --nav-h: 96px; }
+.logo-img { height: 80px; }
+.logo-img-sm { height: 110px; }
+@media (max-width: 600px) { :root { --nav-h: 76px; } .logo-img { height: 60px; } }
