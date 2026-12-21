@@ -11,8 +11,16 @@
 
 <nav class="navbar">
   <a href="index.html" class="logo"><img src="images/logo-white.jpg" alt="FOLK — Foundation For Living Knowledge" class="logo-img" /></a>
-  <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
-  <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="our-work.html" class="active">Our Work</a></li><li><a href="our-team.html">Our Team</a></li><li><a href="get-involved.html">Get Involved</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="blog.html">Blog</a></li></ul>
+  <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="our-work.html" class="active">Our Work</a></li>
+    <li><a href="blog.html">Field Notes</a></li>
+    <li><a href="our-team.html">Team</a></li>
+    <li><a href="get-involved.html">Get Involved</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
 </nav>
 
 <!-- HERO -->
@@ -23,15 +31,18 @@
     <h1>Our Work</h1>
     <div class="title-deco" style="color:white;margin:0.5rem auto"><svg width="60" height="16" viewBox="0 0 60 16" fill="none"><path d="M0 8 C10 1 10 15 20 8 C30 1 30 15 40 8 C50 1 50 15 60 8" stroke="white" stroke-width="1.2" fill="none"/></svg></div>
     <p>Our organization focuses on safeguarding indigenous knowledge systems through documentation and conservation. We engage in disaster-related activities including rescue and relief efforts, and conducting awareness and mitigation programs with schools and communities to build resilience for the future.</p>
+    <div class="work-filter"><a href="#heritage">Heritage</a><a href="#knowledge">Indigenous Knowledge</a><a href="#climate">Climate and Disaster</a></div>
   </div>
 </section>
 
 <!-- PROJECT 01 — cream bg, image left -->
-<section class="project bg-cream">
+<div id="heritage" style="scroll-margin-top:var(--nav-h)"></div>
+<section id="p1" class="project bg-cream">
   <div class="project-inner">
     <div class="proj-img-ph"><img loading="lazy" decoding="async" class="site-img" src="images/work-temple.jpg" alt="Kathkuni temple — Chehni village, Himachal Pradesh" /></div>
     <div class="proj-content">
       <div class="proj-number">01</div>
+      <div class="proj-tagline"><span class="field-tag">Heritage</span><span class="field-place">Chehni, Tirthan Valley</span></div>
       <h3>Indigenous Heritage Protection and Safeguarding Kathkuni Temple in Himachal Pradesh, India</h3>
       <p>The project undertaken in the village Chehni, Tirthan Valley, is about restoration and safeguarding the cultural identity embedded within the intricate wooden structures and ancient construction techniques.</p>
       <div class="accordion-body">
@@ -43,11 +54,13 @@
 </section>
 
 <!-- PROJECT 02 — dark bg, image right -->
-<section class="project bg-dark">
+<div id="climate" style="scroll-margin-top:var(--nav-h)"></div>
+<section id="p2" class="project bg-dark">
   <div class="project-inner reverse">
     <div class="proj-img-ph"><img loading="lazy" decoding="async" class="site-img" src="images/work-collapse.jpg" alt="Disaster response — Himachal Pradesh and Kerala" /></div>
     <div class="proj-content light">
       <div class="proj-number light">02</div>
+      <div class="proj-tagline"><span class="field-tag">Disaster</span><span class="field-place">Kerala 2018, Himachal Pradesh 2023</span></div>
       <h3>Disaster in Himachal Pradesh and Kerala: Rescue, Relief, and Assessment</h3>
       <p>The organization responded to disasters in Kerala in 2018 and Himachal Pradesh in 2023 with relief and rescue efforts.</p>
       <div class="accordion-body">
@@ -60,11 +73,12 @@
 </section>
 
 <!-- PROJECT 03 — cream bg, image left -->
-<section class="project bg-cream">
+<section id="p3" class="project bg-cream">
   <div class="project-inner">
     <div class="proj-img-ph"><img loading="lazy" decoding="async" class="site-img" src="images/work-flood-damage.jpg" alt="Flood damage assessment — Kullu Mandi heritage" /></div>
     <div class="proj-content">
       <div class="proj-number">03</div>
+      <div class="proj-tagline"><span class="field-tag">Heritage</span><span class="field-place">Kullu-Mandi region</span></div>
       <h3>Impact Assessment of Floods on Heritage, Himachal Pradesh</h3>
       <p>The Impact Assessment Report on the Cultural Heritage of the Kullu-Mandi region in Himachal Pradesh, India, following the 2023 disaster, sheds light on the profound effects on both tangible and intangible aspects of culture.</p>
       <div class="accordion-body">
@@ -76,11 +90,12 @@
 </section>
 
 <!-- PROJECT 04 — dark bg, image right -->
-<section class="project bg-dark">
+<section id="p4" class="project bg-dark">
   <div class="project-inner reverse">
     <div class="proj-img-ph"><img loading="lazy" decoding="async" class="site-img" src="images/work-community.jpg" alt="School safety program — Kullu, Himachal Pradesh" /></div>
     <div class="proj-content light">
       <div class="proj-number light">04</div>
+      <div class="proj-tagline"><span class="field-tag">Disaster</span><span class="field-place">Kullu</span></div>
       <h3>School Safety Programs: Kullu, Himachal Pradesh</h3>
       <p>Our organization collaborated with district administration, Kullu, to enhance disaster preparedness and ensure the safety of school students and staff.</p>
       <div class="accordion-body">
@@ -92,11 +107,13 @@
 </section>
 
 <!-- PROJECT 05 — cream bg, image left -->
-<section class="project bg-cream">
+<div id="knowledge" style="scroll-margin-top:var(--nav-h)"></div>
+<section id="p5" class="project bg-cream">
   <div class="project-inner">
     <div class="proj-img-ph"><img loading="lazy" decoding="async" class="site-img" src="images/work-spring.jpg" alt="Natural water source — traditional stone structure" /></div>
     <div class="proj-content">
       <div class="proj-number">05</div>
+      <div class="proj-tagline"><span class="field-tag">Knowledge</span><span class="field-place">Himachal Pradesh</span></div>
       <h3>Mapping of Natural Water Sources, Himachal Pradesh</h3>
       <p>This project documents and maps traditional natural water sources across the Kullu-Mandi region of Himachal Pradesh, preserving indigenous knowledge of water management systems.</p>
       <div class="accordion-body">
@@ -108,11 +125,12 @@
 </section>
 
 <!-- PROJECT 06 — dark bg, image right -->
-<section class="project bg-dark">
+<section id="p6" class="project bg-dark">
   <div class="project-inner reverse">
     <div class="proj-img-ph"><img loading="lazy" decoding="async" class="site-img" src="images/work-weaving.jpg" alt="Traditional craft — wool weaving" /></div>
     <div class="proj-content light">
       <div class="proj-number light">06</div>
+      <div class="proj-tagline"><span class="field-tag">Knowledge</span><span class="field-place">Himachal Pradesh</span></div>
       <h3>Documentation of Traditional Knowledge System</h3>
       <p>Our organization is dedicated to documenting and preserving traditional indigenous knowledge systems, focusing on crafts such as bamboo and wool weaving, as well as unique practices like mirror making and the use of water mills (Gharat).</p>
       <div class="accordion-body">
@@ -123,11 +141,27 @@
   </div>
 </section>
 
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="cta-inner">
+    <div>
+      <span class="eyebrow light">Work with us</span>
+      <h2>Help keep living knowledge alive in the mountains.</h2>
+      <p>We welcome interns, volunteers, researchers and partner organisations who share our commitment to community-led resilience.</p>
+    </div>
+    <div class="cta-ways">
+      <a class="cta-way" href="get-involved.html"><div><strong>Intern or volunteer</strong><small>Field and research opportunities</small></div><span class="arr">&rarr;</span></a>
+      <a class="cta-way" href="contact.html"><div><strong>Partner with FOLK</strong><small>Programmes, research and CSR collaborations</small></div><span class="arr">&rarr;</span></a>
+      <a class="cta-way" href="mailto:folk.india@hotmail.com"><div><strong>Write to us</strong><small>folk.india@hotmail.com</small></div><span class="arr">&rarr;</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-brand"><div class="logo-sm"><img src="images/logo-white.jpg" alt="FOLK — Foundation For Living Knowledge" class="logo-img-sm" /></div><p class="copy">© 2024 by FOLK</p></div>
-    <div class="footer-col"><h4>Menu</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="our-work.html">Our Work</a></li><li><a href="our-team.html">Our Team</a></li><li><a href="get-involved.html">Get Involved</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="blog.html">Blogs</a></li></ul></div>
+    <div class="footer-brand"><div class="logo-sm"><img src="images/logo-white.jpg" alt="FOLK — Foundation For Living Knowledge" class="logo-img-sm" /></div><p class="copy">© <span data-year>2026</span> Foundation For Living Knowledge</p></div>
+    <div class="footer-col"><h4>Menu</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="our-work.html">Our Work</a></li><li><a href="our-team.html">Our Team</a></li><li><a href="get-involved.html">Get Involved</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="blog.html">Field Notes</a></li></ul></div>
     <div class="footer-col"><h4>Contact Us</h4><address>Reg. Office: F-89, Upper Ground Floor, Vishnu Garden, West, Delhi, New Delhi, Delhi, India, 110018<br><br>Operation Office: Gandhinagar, Kullu, Himachal Pradesh<br><br><a href="mailto:folk.india@hotmail.com">folk.india@hotmail.com</a><br><a href="tel:+919867633388">+91-9867633388</a></address></div>
     <div class="footer-col"><h4>Stay Tuned</h4><div class="social-round"><a href="https://api.whatsapp.com/message/43WELYTEPMSCD1" title="WhatsApp" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></a><a href="https://www.instagram.com/folk.organization" title="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/company/82987163" title="LinkedIn" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a><a href="https://www.facebook.com/folk.organization" title="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a></div></div>
   </div>

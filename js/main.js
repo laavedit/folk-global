@@ -51,17 +51,20 @@ class Carousel {
 }
 document.querySelectorAll('.carousel-wrap').forEach(el => new Carousel(el));
 
-// Minimal forms
+// Forms: open the visitor's email app with the message ready to send
 document.querySelectorAll('form.form-minimal').forEach(form => {
   form.addEventListener('submit', e => {
     e.preventDefault();
-    const btn = form.querySelector('[type=submit]');
-    const orig = btn.textContent;
-    btn.textContent = '✓ Sent!';
-    btn.disabled = true;
-    setTimeout(() => { btn.textContent = orig; btn.disabled = false; form.reset(); }, 3500);
+    const d = new FormData(form);
+    const name = [d.get('fname'), d.get('lname')].filter(Boolean).join(' ');
+    const kind = form.id === 'form-join' ? 'Internship / volunteering enquiry' : 'Enquiry from website';
+    const body = `${d.get('message') || ''}\n\n${name}\n${d.get('email') || ''}`;
+    window.location.href = `mailto:folk.india@hotmail.com?subject=${encodeURIComponent(kind + (name ? ' from ' + name : ''))}&body=${encodeURIComponent(body)}`;
   });
 });
+
+// Current year in footer
+document.querySelectorAll('[data-year]').forEach(el => el.textContent = new Date().getFullYear());
 
 // Accordion (Read More / Read Less)
 document.querySelectorAll('.accordion-toggle').forEach(btn => {
@@ -82,7 +85,7 @@ if ('IntersectionObserver' in window) {
   const obs = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; obs.unobserve(e.target); } });
   }, { threshold: 0.08 });
-  document.querySelectorAll('.home-team-card, .founder-card, .assoc-card, .blog-card, .proj-number').forEach(el => {
+  document.querySelectorAll('.home-team-card, .founder-card, .assoc-card, .blog-card, .proj-number, .theme, .work-card, .person, .note-item, .fact').forEach(el => {
     el.style.opacity = '0'; el.style.transform = 'translateY(18px)'; el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
     obs.observe(el);
   });
